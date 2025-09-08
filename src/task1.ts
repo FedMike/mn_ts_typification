@@ -1,0 +1,39 @@
+interface IProduct {
+    price:number,
+    isNew: boolean,
+    isSale: boolean,
+    title: string
+}
+
+interface IVehicle {
+    wheels:number,
+    year: number,
+    brand: string
+}
+
+interface ICar extends IProduct, IVehicle{
+    type: string,
+    model: string
+}
+
+//const iauto: ICar = {}
+
+type Product = {
+    price:number,
+    isNew: boolean,
+    isSale: boolean,
+    title: string
+}
+
+type Vehicle = {
+    wheels:number,
+    year: number,
+    brand: string
+}
+
+type Car = {
+    type: string,
+    model: string
+} & Product & Vehicle
+
+//const auto: Car = {}
